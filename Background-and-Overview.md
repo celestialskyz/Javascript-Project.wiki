@@ -1,0 +1,1 @@
+With Corona being the top story causing massive shut downs of the global economy and travel bans, I want to create a site that can track the cases & also bring some inspirational quotes to help us all through.
