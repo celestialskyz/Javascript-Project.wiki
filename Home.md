@@ -1,1 +1,2 @@
-Welcome to the Javascript-Project wiki!
+Welcome to My JS project
+
