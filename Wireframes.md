@@ -1,1 +1,1 @@
-![](https://openplaybill-seeds.s3.amazonaws.com/FullStackPhotos/Screen+Shot+2020-04-26+at+7.56.10+PM.png)`
+![](https://openplaybill-seeds.s3.amazonaws.com/FullStackPhotos/wireframs_js.png)`
